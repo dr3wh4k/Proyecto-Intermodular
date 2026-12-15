@@ -443,4 +443,3 @@ Fuentes oficiales (consultadas en diciembre de 2026):
 - Ley 31/1995, de Prevención de Riesgos Laborales: <https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292>
 - RD 614/2001 (riesgo eléctrico), RD 487/1997 (manipulación de cargas), RD 488/1997 (pantallas de visualización), RD 486/1997 (lugares de trabajo), RD 773/1997 (EPI) y RD 171/2004 (coordinación de actividades empresariales). Guías técnicas del INSST: <https://www.insst.es/>
 
-> Las fechas y condiciones de las ayudas y de Verifactu cambian a menudo. Antes de la entrega final se volverán a comprobar en estas mismas fuentes.
