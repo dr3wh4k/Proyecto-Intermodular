@@ -1,6 +1,6 @@
 # A2. Viabilidad y planificación inicial del proyecto
 
-**Proyecto Intermodular · 1.º ASIR · SA1 · RA1 **
+Proyecto Intermodular · 1.º ASIR · SA1 · RA1 **
 **Empresa:** CyberNova · **Proyecto:** Diseño del sistema informático empresarial de CyberNova (definido en la [A1](A1-analisis-empresa.md))
 
 
