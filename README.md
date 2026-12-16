@@ -180,6 +180,18 @@ CyberNova/
     └── vlan.png
 ```
 
+## Criterios de aceptación previstos
+
+Estas pruebas se ejecutarán en el laboratorio cuando estén disponibles las configuraciones correspondientes.
+
+| Área | Prueba | Resultado esperado | Evidencia |
+|---|---|---|---|
+| Segmentación | Comprobar el acceso desde una VLAN de usuarios a la gestión del CPD. | La política bloquea el acceso y registra el intento. | Registro del firewall y origen de la prueba. |
+| Servicios públicos | Verificar desde la red externa el acceso al portal y a un servicio interno. | El portal publicado responde y el servicio interno queda restringido. | Resultado de ambas comprobaciones y reglas aplicadas. |
+| Conectividad entre sedes | Comprobar el acceso desde otra sede a un servicio autorizado. | El servicio responde a través del enlace privado conforme a la política. | Ruta observada y resultado de la comprobación. |
+| Recuperación | Restaurar un archivo de prueba desde una copia. | La suma SHA-256 del archivo restaurado coincide con la original. | Registro de la restauración y ambas sumas. |
+| Monitorización | Generar un evento de prueba desde un equipo administrado. | El sistema central recibe el evento e identifica el origen y la hora. | Registro original y evento recibido. |
+
 ## Hoja de ruta
 
 - [x] Definición inicial de la empresa.
